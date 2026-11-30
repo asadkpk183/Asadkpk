@@ -98,5 +98,20 @@
     "issueDate": "10-10-2025",
     "expiryDate": "09-10-2030",
     "renewalDate": "09-10-2030"
+  },
+  "3210290558673": {
+    "photo": "photos/3210290558673.jpg",
+    "photoData": null,
+    "cnic": "3210290558673",
+    "name": "Muhammad Arsalan",
+    "fatherName": "Shahid Hussain",
+    "dob": "01-04-2008",
+    "bloodGroup": "N/A",
+    "cityAddress": "P/O Gadhai Chut sarkani tehsil zilla Dera Ghazi Khan",
+    "licenseNo": "2224563542544",
+    "licenseType": "M.CYCLE+M.CAR/JEEP",
+    "issueDate": "10-10-2025",
+    "expiryDate": "09-10-2030",
+    "renewalDate": "09-10-2030"
   }
 }
