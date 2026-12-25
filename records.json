@@ -233,5 +233,20 @@
     "issueDate": "11-02-2019",
     "expiryDate": "10-02-2028",
     "renewalDate": "10-02-2028"
+  },
+  "6110199097925": {
+    "photo": "photos/6110199097925.jpg",
+    "photoData": null,
+    "cnic": "6110199097925",
+    "name": "Muhammad Saifullah Abbasi",
+    "fatherName": "Muhammad Safeer",
+    "dob": "04-03-1993",
+    "bloodGroup": "N/A",
+    "cityAddress": "P/O Lora Gorini Havelian District  Abbottabad Pakistan",
+    "licenseNo": "45564341232",
+    "licenseType": "M.CYCLE+M.CAR/JEEP",
+    "issueDate": "11-02-2019",
+    "expiryDate": "10-02-2028",
+    "renewalDate": "10-02-2028"
   }
 }
